@@ -10,6 +10,10 @@ program's whole output, so it is deterministic and gate-valid
 import os
 
 LINE = (
+    # The joke: a GPS unit, calm and certain, reroutes the driver
+    # straight into a lake — and has already cleared it with the lake.
+    # No "recalculating" cliché: the laugh is the machine's cheerful
+    # confidence colliding with being completely lost.
     "In 300 metres, turn left into the lake. "
     "I have checked the lake. The lake is fine with this."
 )
